@@ -1,0 +1,15 @@
+{
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Set a day to null for closed.",
+  "timezone": "America/Chicago",
+  "openWord": "Pouring now",
+  "weekly": {
+    "mon": { "open": "07:00", "close": "14:00" },
+    "tue": { "open": "07:00", "close": "14:00" },
+    "wed": { "open": "07:00", "close": "14:00" },
+    "thu": { "open": "07:00", "close": "14:00" },
+    "fri": { "open": "07:00", "close": "14:00" },
+    "sat": { "open": "08:00", "close": "14:00" },
+    "sun": { "open": "08:00", "close": "13:00" }
+  },
+  "exceptions": [ { "date": "2026-12-25", "closed": true, "label": "Christmas Day" } ]
+}

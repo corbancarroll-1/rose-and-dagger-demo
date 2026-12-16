@@ -1,0 +1,9 @@
+{
+  "_howto": "Who's parked in The Grounds. days use mon..sun. Edit when the schedule changes.",
+  "timezone": "America/Chicago",
+  "trucks": [
+    { "name": "El Hombre Tacos", "food": "Breakfast and street tacos", "days": ["tue","thu","sat"] },
+    { "name": "Sanford Sourdough", "food": "Sourdough loaves and pastries", "days": ["wed","sat"] },
+    { "name": "Churros ATX", "food": "Fresh churros", "days": ["fri","sat","sun"] }
+  ]
+}
